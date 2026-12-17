@@ -1,5 +1,237 @@
 [
   {
+    "version": "2.6.2",
+    "date": "2026-12-17",
+    "changes": {
+      "ar": [
+        "تصلك رسالة في البريد عند تحديث التطبيق، مع زر لمعرفة الجديد"
+      ],
+      "en": [
+        "A message in the mailbox tells you when the app has been updated, with a button to see what's new"
+      ],
+      "fa": [
+        "هنگام به‌روزرسانی برنامه پیامی در صندوق پیام دریافت می‌کنید، همراه با دکمهٔ دیدن تازه‌ها"
+      ],
+      "ur": [
+        "ایپ اپ ڈیٹ ہونے پر میل باکس میں پیغام آتا ہے، نیا کیا ہے دیکھنے کے بٹن کے ساتھ"
+      ],
+      "id": [
+        "Pesan di kotak surat memberi tahu saat aplikasi diperbarui, dengan tombol untuk melihat yang baru"
+      ],
+      "ms": [
+        "Mesej dalam peti mel memberitahu apabila aplikasi dikemas kini, dengan butang untuk melihat yang baharu"
+      ],
+      "ru": [
+        "Сообщение в почтовом ящике сообщает об обновлении приложения, с кнопкой «Что нового»"
+      ],
+      "tr": [
+        "Uygulama güncellendiğinde posta kutusunda bir mesaj ve yenilikleri görmek için bir düğme"
+      ],
+      "hi": [
+        "ऐप अपडेट होने पर मेलबॉक्स में संदेश आता है, नया क्या है देखने के बटन के साथ"
+      ],
+      "bn": [
+        "অ্যাপ আপডেট হলে মেইলবক্সে বার্তা আসে, নতুন কী আছে দেখার বোতামসহ"
+      ],
+      "ha": [
+        "Saƙo a akwatin saƙonni yana sanar da kai idan an sabunta manhajar, tare da maɓallin ganin sababbin abubuwa"
+      ],
+      "fr": [
+        "Un message dans la boîte de réception vous indique quand l'application a été mise à jour, avec un bouton pour voir les nouveautés"
+      ],
+      "zh": [
+        "应用更新后，信箱中会有一条消息通知您，并附有查看新功能的按钮"
+      ],
+      "am": [
+        "መተግበሪያው ሲዘምን በመልእክት ሳጥን ውስጥ መልእክት ይደርስዎታል፣ አዲሱን ለማየት ቁልፍ ጋር"
+      ],
+      "az-Latn": [
+        "Tətbiq yeniləndikdə poçt qutusunda mesaj və yenilikləri görmək üçün düymə"
+      ],
+      "de": [
+        "Eine Nachricht im Postfach zeigt an, wenn die App aktualisiert wurde, mit einer Schaltfläche für die Neuerungen"
+      ],
+      "es": [
+        "Un mensaje en el buzón te avisa cuando la aplicación se ha actualizado, con un botón para ver las novedades"
+      ],
+      "gu": [
+        "ઍપ અપડેટ થાય ત્યારે મેઇલબૉક્સમાં સંદેશ આવે છે, નવું શું છે જોવાના બટન સાથે"
+      ],
+      "kk-Cyrl": [
+        "Қолданба жаңартылғанда пошта жәшігінде хабарлама және жаңалықтарды көру түймесі шығады"
+      ],
+      "ku-Arab": [
+        "کاتێک بەرنامەکە نوێدەکرێتەوە، نامەیەک لە سندوقی پۆستدا ئاگادارت دەکاتەوە، لەگەڵ دوگمەی بینینی نوێیەکان"
+      ],
+      "ku-Latn": [
+        "Dema sepan tê nûkirin, peyamek di qutiya postê de te agahdar dike, bi bişkokek ji bo dîtina nûyan"
+      ],
+      "ml": [
+        "ആപ്പ് അപ്ഡേറ്റ് ചെയ്യുമ്പോൾ മെയിൽബോക്സിൽ സന്ദേശം വരും, പുതിയത് കാണാനുള്ള ബട്ടണോടെ"
+      ],
+      "my": [
+        "အက်ပ် အပ်ဒိတ်ဖြစ်သောအခါ စာတိုက်ပုံးတွင် မက်ဆေ့ချ်တစ်စောင် ရောက်လာပြီး အသစ်များကြည့်ရန် ခလုတ်ပါရှိသည်"
+      ],
+      "om": [
+        "Yeroo appichi haaromfamu ergaan saanduqa ergaa keessatti si beeksisa, qabduu haaraa ilaaluu wajjin"
+      ],
+      "pa": [
+        "ਐਪ ਅੱਪਡੇਟ ਹੋਣ 'ਤੇ ਮੇਲਬਾਕਸ ਵਿੱਚ ਸੁਨੇਹਾ ਆਉਂਦਾ ਹੈ, ਨਵਾਂ ਕੀ ਹੈ ਵੇਖਣ ਦੇ ਬਟਨ ਨਾਲ"
+      ],
+      "pnb": [
+        "ایپ اپڈیٹ ہون تے میل باکس وچ سنیہا آندا اے، نواں کی اے ویکھن دے بٹن نال"
+      ],
+      "ps": [
+        "کله چې اپلیکیشن تازه شي، په پوستي بکس کې پیغام درځي، د نويو شیانو د لیدو تڼۍ سره"
+      ],
+      "so": [
+        "Fariin sanduuqa boostada ayaa kuu sheegaysa marka abka la cusboonaysiiyo, oo leh badhan aad ku aragto waxa cusub"
+      ],
+      "sw": [
+        "Ujumbe kwenye sanduku la barua unakujulisha programu inaposasishwa, pamoja na kitufe cha kuona mapya"
+      ],
+      "ta": [
+        "செயலி புதுப்பிக்கப்படும்போது அஞ்சல் பெட்டியில் செய்தி வரும், புதியவற்றைக் காணும் பொத்தானுடன்"
+      ],
+      "uz": [
+        "Ilova yangilanganda pochta qutisida xabar va yangiliklarni koʻrish tugmasi chiqadi"
+      ],
+      "uz-Cyrl": [
+        "Илова янгиланганда почта қутисида хабар ва янгиликларни кўриш тугмаси чиқади"
+      ]
+    },
+    "android": {
+      "ar": [
+        "إصلاح أسطر صفحات المصحف على هواتف أندرويد الحديثة (أندرويد 15 فما فوق): كل سطر يحتفظ بكلماته كاملة كما في المصحف المطبوع",
+        "تقليب أسرع لصفحات المصحف"
+      ],
+      "en": [
+        "Fixed Mushaf page lines on newer Android phones (Android 15 and later): every line keeps all its words, as in the printed Mushaf",
+        "Faster page turning in the Mushaf"
+      ],
+      "fa": [
+        "اصلاح سطرهای صفحات مصحف در گوشی‌های اندروید جدید (اندروید ۱۵ و بالاتر): هر سطر همهٔ کلمات خود را مانند مصحف چاپی نگه می‌دارد",
+        "ورق زدن سریع‌تر صفحات مصحف"
+      ],
+      "ur": [
+        "نئے اینڈرائیڈ فونز (اینڈرائیڈ 15 اور بعد) پر مصحف کے صفحات کی سطریں درست کر دی گئیں: ہر سطر میں اس کے تمام الفاظ چھپے ہوئے مصحف کی طرح رہتے ہیں",
+        "مصحف کے صفحات تیزی سے پلٹتے ہیں"
+      ],
+      "id": [
+        "Perbaikan baris halaman Mushaf di ponsel Android terbaru (Android 15 ke atas): setiap baris memuat semua katanya, seperti Mushaf cetak",
+        "Membalik halaman Mushaf lebih cepat"
+      ],
+      "ms": [
+        "Pembetulan baris halaman Mushaf pada telefon Android terkini (Android 15 dan ke atas): setiap baris mengekalkan semua perkataannya, seperti Mushaf bercetak",
+        "Menyelak halaman Mushaf lebih pantas"
+      ],
+      "ru": [
+        "Исправлены строки страниц Мусхафа на новых телефонах Android (Android 15 и новее): каждая строка сохраняет все свои слова, как в печатном Мусхафе",
+        "Более быстрое перелистывание страниц Мусхафа"
+      ],
+      "tr": [
+        "Yeni Android telefonlarda (Android 15 ve üzeri) Mushaf sayfa satırları düzeltildi: her satır, basılı Mushaf'taki gibi tüm kelimelerini korur",
+        "Mushaf'ta daha hızlı sayfa çevirme"
+      ],
+      "hi": [
+        "नए Android फ़ोन (Android 15 और बाद के) पर मुसहफ़ के पन्नों की पंक्तियाँ ठीक की गईं: हर पंक्ति में उसके सभी शब्द छपे मुसहफ़ की तरह रहते हैं",
+        "मुसहफ़ के पन्ने तेज़ी से पलटते हैं"
+      ],
+      "bn": [
+        "নতুন Android ফোনে (Android 15 ও পরবর্তী) মুসহাফের পৃষ্ঠার লাইন ঠিক করা হয়েছে: প্রতিটি লাইন ছাপা মুসহাফের মতো তার সব শব্দ ধরে রাখে",
+        "মুসহাফে আরও দ্রুত পৃষ্ঠা উল্টানো"
+      ],
+      "ha": [
+        "An gyara layukan shafukan Mushaf a sabbin wayoyin Android (Android 15 zuwa sama): kowane layi yana riƙe da dukkan kalmominsa, kamar Mushaf ɗin da aka buga",
+        "Saurin juya shafukan Mushaf"
+      ],
+      "fr": [
+        "Correction des lignes des pages du Mushaf sur les téléphones Android récents (Android 15 et plus) : chaque ligne garde tous ses mots, comme dans le Mushaf imprimé",
+        "Pages du Mushaf tournées plus rapidement"
+      ],
+      "zh": [
+        "修复了较新 Android 手机（Android 15 及以上）上经书页面的行：每一行都像印刷版经书一样保留全部词语",
+        "经书翻页更快"
+      ],
+      "am": [
+        "በአዲስ የAndroid ስልኮች (Android 15 እና ከዚያ በኋላ) የሙስሐፍ ገጾች መስመሮች ተስተካክለዋል፦ እያንዳንዱ መስመር እንደ ታተመው ሙስሐፍ ሁሉንም ቃላቱን ይይዛል",
+        "በሙስሐፍ ውስጥ ፈጣን የገጽ መገልበጥ"
+      ],
+      "az-Latn": [
+        "Yeni Android telefonlarında (Android 15 və sonrası) Mushaf səhifə sətirləri düzəldildi: hər sətir, çap olunmuş Mushafda olduğu kimi, bütün sözlərini saxlayır",
+        "Mushafda daha sürətli səhifə çevirmə"
+      ],
+      "de": [
+        "Zeilen der Mushaf-Seiten auf neueren Android-Handys (Android 15 und neuer) korrigiert: Jede Zeile behält alle ihre Wörter, wie im gedruckten Mushaf",
+        "Schnelleres Umblättern im Mushaf"
+      ],
+      "es": [
+        "Corregidas las líneas de las páginas del Mushaf en teléfonos Android recientes (Android 15 o posterior): cada línea conserva todas sus palabras, como en el Mushaf impreso",
+        "Paso de página más rápido en el Mushaf"
+      ],
+      "gu": [
+        "નવા Android ફોન (Android 15 અને પછીના) પર મુસ્હફનાં પાનાંની લીટીઓ સુધારી: દરેક લીટી છાપેલા મુસ્હફની જેમ તેના બધા શબ્દો રાખે છે",
+        "મુસ્હફમાં ઝડપી પાનું ફેરવવું"
+      ],
+      "kk-Cyrl": [
+        "Жаңа Android телефондарында (Android 15 және одан кейінгі) Мұсхаф беттерінің жолдары түзетілді: әр жол басылған Мұсхафтағыдай барлық сөздерін сақтайды",
+        "Мұсхаф беттерін жылдамырақ парақтау"
+      ],
+      "ku-Arab": [
+        "ڕاستکردنەوەی دێڕەکانی پەڕەکانی موسحەف لە مۆبایلە نوێکانی ئەندرۆید (ئەندرۆید ١٥ و دواتر): هەر دێڕێک هەموو وشەکانی خۆی دەپارێزێت وەک موسحەفی چاپکراو",
+        "هەڵدانەوەی خێراتری پەڕەکانی موسحەف"
+      ],
+      "ku-Latn": [
+        "Rêzên rûpelên Mushefê li ser têlefonên Androidê yên nû (Android 15 û piştre) hatin rastkirin: her rêz hemû peyvên xwe diparêze, wek Mushefa çapkirî",
+        "Zûtir zivirandina rûpelên Mushefê"
+      ],
+      "ml": [
+        "പുതിയ Android ഫോണുകളിൽ (Android 15-ഉം അതിനുശേഷവും) മുസ്ഹഫ് പേജുകളിലെ വരികൾ ശരിയാക്കി: ഓരോ വരിയും അച്ചടിച്ച മുസ്ഹഫിലെ പോലെ അതിലെ എല്ലാ വാക്കുകളും നിലനിർത്തുന്നു",
+        "മുസ്ഹഫിൽ വേഗത്തിലുള്ള പേജ് മറിക്കൽ"
+      ],
+      "my": [
+        "Android ဖုန်းအသစ်များ (Android 15 နှင့်အထက်) တွင် မုစ်ဟဖ် စာမျက်နှာ စာကြောင်းများကို ပြင်ဆင်ထားသည်- စာကြောင်းတိုင်းသည် ပုံနှိပ်မုစ်ဟဖ်ကဲ့သို့ စကားလုံးအားလုံးကို ထိန်းထားသည်",
+        "မုစ်ဟဖ်တွင် စာမျက်နှာ ပိုမြန်စွာ လှန်နိုင်သည်"
+      ],
+      "om": [
+        "Sararoonni fuula Mushafaa bilbilota Android haaraa (Android 15 fi isaa booda) irratti sirreeffaman: sararri hundi akkuma Mushafa maxxanfamee jechoota isaa hunda qaba",
+        "Fuula Mushafaa saffisaan garagalchuu"
+      ],
+      "pa": [
+        "ਨਵੇਂ Android ਫ਼ੋਨਾਂ (Android 15 ਅਤੇ ਬਾਅਦ) 'ਤੇ ਮੁਸਹਫ਼ ਦੇ ਪੰਨਿਆਂ ਦੀਆਂ ਲਾਈਨਾਂ ਠੀਕ ਕੀਤੀਆਂ: ਹਰ ਲਾਈਨ ਛਪੇ ਮੁਸਹਫ਼ ਵਾਂਗ ਆਪਣੇ ਸਾਰੇ ਸ਼ਬਦ ਰੱਖਦੀ ਹੈ",
+        "ਮੁਸਹਫ਼ ਵਿੱਚ ਤੇਜ਼ ਪੰਨਾ ਪਲਟਣਾ"
+      ],
+      "pnb": [
+        "نویں اینڈرائیڈ فوناں (اینڈرائیڈ 15 تے بعد) اُتے مصحف دے صفحیاں دیاں سطراں ٹھیک کیتیاں: ہر سطر چھپے ہوئے مصحف وانگ اپنے سارے لفظ رکھدی اے",
+        "مصحف دے صفحے چھیتی پلٹدے نیں"
+      ],
+      "ps": [
+        "د نوو اندرویډ تلیفونونو (اندرویډ ۱۵ او وروسته) د مصحف د پاڼو کرښې سمې شوې: هره کرښه د چاپي مصحف په څېر خپلې ټولې کلمې ساتي",
+        "د مصحف د پاڼو چټک اړول"
+      ],
+      "so": [
+        "Waxaa la saxay safafka bogagga Mushafka ee taleefannada Android-ka cusub (Android 15 iyo wixii ka dambeeya): saf kastaa wuxuu hayaa dhammaan erayadiisa, sida Mushafka la daabacay",
+        "Rogidda bogagga Mushafka oo ka dhakhso badan"
+      ],
+      "sw": [
+        "Mistari ya kurasa za Msahafu imerekebishwa kwenye simu mpya za Android (Android 15 na kuendelea): kila mstari unabaki na maneno yake yote, kama Msahafu uliochapishwa",
+        "Kufungua kurasa za Msahafu kwa haraka zaidi"
+      ],
+      "ta": [
+        "புதிய Android போன்களில் (Android 15 மற்றும் அதற்குப் பின்) முஸ்ஹஃப் பக்க வரிகள் சரிசெய்யப்பட்டன: ஒவ்வொரு வரியும் அச்சிட்ட முஸ்ஹஃபில் உள்ளதுபோல் அதன் எல்லா சொற்களையும் வைத்திருக்கிறது",
+        "முஸ்ஹஃபில் வேகமான பக்கம் புரட்டல்"
+      ],
+      "uz": [
+        "Yangi Android telefonlarida (Android 15 va undan keyingi) Mushaf sahifalari satrlari tuzatildi: har bir satr bosma Mushafdagidek barcha soʻzlarini saqlaydi",
+        "Mushafda sahifalarni tezroq varaqlash"
+      ],
+      "uz-Cyrl": [
+        "Янги Android телефонларида (Android 15 ва ундан кейинги) Мусҳаф саҳифалари сатрлари тузатилди: ҳар бир сатр босма Мусҳафдагидек барча сўзларини сақлайди",
+        "Мусҳафда саҳифаларни тезроқ варақлаш"
+      ]
+    }
+  },
+  {
     "version": "2.1.9",
     "date": "2026-05-28",
     "changes": {
