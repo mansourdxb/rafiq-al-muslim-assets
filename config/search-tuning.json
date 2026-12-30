@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "version": 1,
+  "updated": "2026-12-29",
+  "about": "Rafiq Al Muslim remote search tuning. Data only. Publish to rafiq-al-muslim-assets/config/search-tuning.json after review. Guide: docs/search-tuning.md in the app repo.",
+  "rules": [
+    {
+      "id": "ar-surah-tabarak-typo",
+      "type": "shortcut",
+      "langs": [
+        "*"
+      ],
+      "terms": [
+        "سورة تبرك",
+        "سوره تبرك"
+      ],
+      "card": "shortcut-mulk",
+      "note": "Search insights 2026-12: «سورة تبرك» (missing alef). Adds the Surah al-Mulk card and keeps the user's words, so 67:1 stays first in results (rewriting to «تبارك» put 25:1 first). Whole phrase only: «التبرك» (seeking blessing) is a real word."
+    },
+    {
+      "id": "zh-jumuah-pinyin",
+      "type": "topic",
+      "langs": [
+        "zh"
+      ],
+      "terms": [
+        "zhu ma",
+        "zhuma"
+      ],
+      "topic": "جمعه",
+      "note": "Search insights 2026-12: pinyin for 主麻 (Friday prayer). 主麻 itself is built into the app."
+    }
+  ]
+}
