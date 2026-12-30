@@ -1768,7 +1768,7 @@
   },
   "lingala_zakaria": {
    "lang": "ln",
-   "script": null,
+   "script": "Latn",
    "direction": "ltr",
    "listed": true,
    "title": "Lingala Translation - Mohammed Balangogo",
@@ -1777,18 +1777,19 @@
    "description": "Translated by Zakaria Muhammad Balangogo",
    "upstream_version": "1.0.2",
    "last_update": 1751452809,
-   "file": null,
-   "bytes": null,
-   "sha256": null,
-   "count": null,
-   "built_from": null,
+   "file": "lingala_zakaria.json",
+   "bytes": 968299,
+   "sha256": "1bcd4749d3af5ed1bf13e62e07d11279a571d125ffd39fac4433057e808db932",
+   "count": 6236,
+   "built_from": "csv",
    "source_file_url": "https://quranenc.com/downloads/csv/lingala_zakaria_v1.0.2-csv.1.csv",
    "source_page": "https://quranenc.com/en/browse/lingala_zakaria",
-   "status": "failed",
-   "warnings": [],
-   "errors": [
-    "no bulk file matches the live API word-for-word (word diffs sqlite=6234, csv=1)"
-   ]
+   "status": "valid_with_warnings",
+   "warnings": [
+    "SQLite and CSV v1.0.2 differ in 6233 verses; csv matches the live API word-for-word, sqlite does not (6233 verses) — pack built from csv",
+    "26:87 written empty (upstream text: 'Suratu Ach-Chu’arâ Eteni 19 Л 535 \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\')"
+   ],
+   "errors": []
   }
  },
  "app_languages": {
@@ -1888,6 +1889,9 @@
   "gu": [
    "gujarati_omari"
   ],
-  "my": []
+  "my": [],
+  "ln": [
+   "lingala_zakaria"
+  ]
  }
 }
